@@ -1,0 +1,27 @@
+# Rift Lab 화면 색 — 리그 오브 레전드 클라이언트 느낌 (짙은 남색 + 금색 + 마법공학 청록)
+[theme]
+base = "dark"
+primaryColor = "#C8AA6E"
+backgroundColor = "#010A13"
+secondaryBackgroundColor = "#0A1428"
+textColor = "#F0E6D2"
+linkColor = "#0AC8B9"
+borderColor = "#463714"
+showWidgetBorder = true
+baseRadius = "2px"
+
+[theme.sidebar]
+backgroundColor = "#050E1A"
+secondaryBackgroundColor = "#0A1428"
+
+[server]
+# static/ 폴더를 /app/static/ 으로 제공한다 (경량 3D 모델 캐시 — assets3d.py)
+enableStaticServing = true
+
+[browser]
+# Streamlit 사용 통계 전송을 끈다 (외부 요청 · 개인정보)
+gatherUsageStats = false
+
+[client]
+# 예상하지 못한 오류가 나도 화면에 오류 추적(traceback)을 보이지 않는다 (NF2004). 자세한 내용은 서버 로그에만 남는다
+showErrorDetails = "none"

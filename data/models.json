@@ -1,0 +1,2153 @@
+{
+ "Garen": [
+  {
+   "name": "Garen_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/garen/skins/base/garen/Garen_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/garen/skins/base/garen_base_tx_cm.png"
+  }
+ ],
+ "Galio": [
+  {
+   "name": "Galio_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/galio/skins/base/galio/Galio_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/galio/skins/base/galio_base_cm_tx.png"
+  }
+ ],
+ "Gangplank": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/gangplank/skins/base/gangplank/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/gangplank/skins/base/gangplank_base_tx_cm.png"
+  }
+ ],
+ "Gragas": [
+  {
+   "name": "MAT_gragas",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/gragas/skins/base/gragas/MAT_gragas.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/gragas/skins/base/gragas.png"
+  }
+ ],
+ "Graves": [
+  {
+   "name": "MAT_gunslinger_base3",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/graves/skins/base/graves/MAT_gunslinger_base3.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/graves/skins/base/graves.png"
+  }
+ ],
+ "Gwen": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/gwen/skins/base/gwen_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/gwen/skins/base/gwen_base_main_tx_cm.png"
+  },
+  {
+   "name": "Scissors",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/gwen/skins/base/gwen_base/Scissors.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/gwen/skins/base/gwen_base_main_weapon_tx_cm.png"
+  },
+  {
+   "name": "Scissors_A_Smear",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/gwen/skins/base/gwen_base/Scissors_A_Smear.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/gwen/skins/base/gwen_base_smears_tx_cm.png"
+  }
+ ],
+ "Gnar": [
+  {
+   "name": "Gnar",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/gnar/skins/base/gnar/Gnar.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/gnar/skins/base/gnar_base_tx_cm.png"
+  },
+  {
+   "name": "Gnar_Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/gnar/skins/base/gnar/Gnar_Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/gnar/skins/base/gnar_base_tx_cm.png"
+  }
+ ],
+ "Nami": [
+  {
+   "name": "Nami_md_mermaid_princess",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nami/skins/base/nami/Nami_md_mermaid_princess.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nami/skins/base/nami_base_tx_cm.png"
+  }
+ ],
+ "Nasus": [
+  {
+   "name": "Nasus_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nasus/skins/base/nasus/Nasus_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nasus/skins/base/nasus.png"
+  }
+ ],
+ "Naafiri": [
+  {
+   "name": "Blades",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/naafiri/skins/base/naafiri_base/Blades.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/naafiri/skins/base/naafiri_base_main_tx_cm.png"
+  },
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/naafiri/skins/base/naafiri_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/naafiri/skins/base/naafiri_base_main_tx_cm.png"
+  }
+ ],
+ "Nautilus": [
+  {
+   "name": "anchor",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nautilus/skins/base/nautilus/anchor.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nautilus/skins/base/nautilus_base_tx_cm.png"
+  },
+  {
+   "name": "blinn1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nautilus/skins/base/nautilus/blinn1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nautilus/skins/base/nautilus_base_tx_cm.png"
+  }
+ ],
+ "Nocturne": [
+  {
+   "name": "riotRig:lambert2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nocturne/skins/base/nocturne/riotRig:lambert2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nocturne/skins/base/nocturne_base_tx_cm.png"
+  }
+ ],
+ "Nunu": [
+  {
+   "name": "Nunu_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nunu/skins/base/nunu/Nunu_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nunu/skins/base/nunu_base_tx_cm.png"
+  },
+  {
+   "name": "claws_short",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nunu/skins/base/nunu/claws_short.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nunu/skins/base/willump_base_tx_cm.png"
+  },
+  {
+   "name": "teeth_small",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nunu/skins/base/nunu/teeth_small.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nunu/skins/base/willump_base_tx_cm.png"
+  },
+  {
+   "name": "willump",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nunu/skins/base/nunu/willump.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nunu/skins/base/willump_base_tx_cm.png"
+  }
+ ],
+ "Nidalee": [
+  {
+   "name": "lambert2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nidalee/skins/base/nidalee2012/lambert2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nidalee/skins/base/nidalee_base_2012_tx_cm.png"
+  }
+ ],
+ "Neeko": [
+  {
+   "name": "HeadQuills",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/neeko/skins/base/neeko_base/HeadQuills.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/neeko/skins/base/neeko_base_tx_cm.png"
+  },
+  {
+   "name": "Neeko_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/neeko/skins/base/neeko_base/Neeko_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/neeko/skins/base/neeko_base_tx_cm.png"
+  }
+ ],
+ "Nilah": [
+  {
+   "name": "Blade",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nilah/skins/base/nilah_base/Blade.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nilah/skins/base/nilah_base_blade_tx_cm.png"
+  },
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nilah/skins/base/nilah_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nilah/skins/base/nilah_base_tx_cm.png"
+  },
+  {
+   "name": "Orb",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/nilah/skins/base/nilah_base/Orb.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/nilah/skins/base/nilah_base_orb_tx_cm.png"
+  }
+ ],
+ "Darius": [
+  {
+   "name": "Darius_TX",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/darius/skins/base/darius/Darius_TX.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/darius/skins/base/darius_base_tx_cm.png"
+  }
+ ],
+ "Diana": [
+  {
+   "name": "diana_base_MD_diana_base2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/diana/skins/base/diana/diana_base_MD_diana_base2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/diana/skins/base/diana_base_tx_cm.png"
+  }
+ ],
+ "Draven": [
+  {
+   "name": "draven_base1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/draven/skins/base/draven/draven_base1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/draven/skins/base/draven_base_tx_cm.png"
+  }
+ ],
+ "Ryze": [
+  {
+   "name": "Ryze_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ryze/skins/base/ryze/Ryze_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ryze/skins/base/ryze.png"
+  }
+ ],
+ "Rakan": [
+  {
+   "name": "Rakan_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rakan/skins/base/rakan_base/Rakan_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rakan/skins/base/rakan_base_tx_cm.png"
+  },
+  {
+   "name": "Rakan_Base_Wing_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rakan/skins/base/rakan_base/Rakan_Base_Wing_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rakan/skins/base/rakan_base_tx_cm.png"
+  }
+ ],
+ "Rammus": [
+  {
+   "name": "riotRig:MAT_rammus",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rammus/skins/base/rammus/riotRig:MAT_rammus.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rammus/skins/base/armordillo.png"
+  }
+ ],
+ "Lux": [
+  {
+   "name": "lux_base_MD_v10_MAT_Lux1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/lux/skins/base/lux/lux_base_MD_v10_MAT_Lux1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/lux/skins/base/lux_base_cm_tx.png"
+  },
+  {
+   "name": "pasted__lambert4",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/lux/skins/base/lux/pasted__lambert4.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/lux/skins/base/lux_base_cm_tx.png"
+  }
+ ],
+ "Rumble": [
+  {
+   "name": "lambert1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rumble/skins/base/rumble/lambert1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rumble/skins/base/rumble_base_tx_cm.png"
+  }
+ ],
+ "Renata": [
+  {
+   "name": "Arm",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base/Arm.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base_body_tx_cm.png"
+  },
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base_body_tx_cm.png"
+  },
+  {
+   "name": "Canister_Glass",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base/Canister_Glass.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base_body_tx_cm.png"
+  },
+  {
+   "name": "Canisters",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base/Canisters.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Gun",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base/Gun.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base_body_tx_cm.png"
+  },
+  {
+   "name": "Jacket",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base/Jacket.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base_body_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Weapon_Glass",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base/Weapon_Glass.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base_body_tx_cm.png"
+  },
+  {
+   "name": "Wing_Folded",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base/Wing_Folded.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renata/skins/base/renata_base_weapon_tx_cm.png"
+  }
+ ],
+ "Renekton": [
+  {
+   "name": "renekton_base_MD_02_lambert2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/renekton/skins/base/renekton/renekton_base_MD_02_lambert2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/renekton/skins/base/renekton_base_tx_cm.png"
+  }
+ ],
+ "Leona": [
+  {
+   "name": "leona_base_mesh_lambert",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/leona/skins/base/leona/leona_base_mesh_lambert.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/leona/skins/base/leona_base_tx_cm.png"
+  }
+ ],
+ "RekSai": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/reksai/skins/base/reksai/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/reksai/skins/base/reksai_base_tx_cm.png"
+  }
+ ],
+ "Rell": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base_tx_cm.png"
+  },
+  {
+   "name": "Horse_Backlegs",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base/Horse_Backlegs.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base_horse_tx_cm.png"
+  },
+  {
+   "name": "Horse_FrontLegs",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base/Horse_FrontLegs.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base_horse_tx_cm.png"
+  },
+  {
+   "name": "Horse_Head",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base/Horse_Head.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base_horse_tx_cm.png"
+  },
+  {
+   "name": "Horse_Midsection",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base/Horse_Midsection.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base_horse_tx_cm.png"
+  },
+  {
+   "name": "Horse_Rear",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base/Horse_Rear.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base_horse_tx_cm.png"
+  },
+  {
+   "name": "Horse_Saddle",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base/Horse_Saddle.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base_horse_tx_cm.png"
+  },
+  {
+   "name": "Horse_Tail",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base/Horse_Tail.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base_horse_tx_cm.png"
+  },
+  {
+   "name": "Lance",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_base/Lance.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rell/skins/base/rell_lance_tx_cm.png"
+  }
+ ],
+ "Rengar": [
+  {
+   "name": "Rengar_Base_MD_Material",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/rengar/skins/base/rengar_base/Rengar_Base_MD_Material.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/rengar/skins/base/rengar_base_tx_cm.png"
+  }
+ ],
+ "Locke": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base_main_tx_cm.png"
+  },
+  {
+   "name": "Case",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base/Case.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Glasses",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base/Glasses.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base_main_tx_cm.png"
+  },
+  {
+   "name": "Hair",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base/Hair.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base_hair_tx_cm.png"
+  },
+  {
+   "name": "Head",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base/Head.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base_main_tx_cm.png"
+  },
+  {
+   "name": "Nailbelt",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base/Nailbelt.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/locke/skins/base/locke_base_weapon_tx_cm.png"
+  }
+ ],
+ "Lucian": [
+  {
+   "name": "Lucian_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/lucian/skins/base/lucian_base/Lucian_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/lucian/skins/base/lucian_base_tx_cm.png"
+  }
+ ],
+ "Lulu": [
+  {
+   "name": "Base_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/lulu/skins/base/lulu/Base_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/lulu/skins/base/lulu_base_tx_cm.png"
+  }
+ ],
+ "Leblanc": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/leblanc/skins/base/leblanc_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/leblanc/skins/base/leblanc_base_tx_cm.png"
+  },
+  {
+   "name": "Cape",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/leblanc/skins/base/leblanc_base/Cape.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/leblanc/skins/base/leblanc_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Legs",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/leblanc/skins/base/leblanc_base/Legs.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/leblanc/skins/base/leblanc_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/leblanc/skins/base/leblanc_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/leblanc/skins/base/leblanc_base_weapon_tx_cm.png"
+  }
+ ],
+ "LeeSin": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/leesin/skins/base/leesin_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/leesin/skins/base/leesin_base_tx_cm.png"
+  }
+ ],
+ "Riven": [
+  {
+   "name": "lambert2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/riven/skins/base/riven/lambert2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/riven/skins/base/riven_base_tx_cm.png"
+  }
+ ],
+ "Lissandra": [
+  {
+   "name": "Lissandra_Death_subm",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/lissandra/skins/base/lissandra/Lissandra_Death_subm.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/lissandra/skins/base/lissandra_base_tx_cm.png"
+  },
+  {
+   "name": "Lissandra_Model_Lissandra1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/lissandra/skins/base/lissandra/Lissandra_Model_Lissandra1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/lissandra/skins/base/lissandra_base_tx_cm.png"
+  }
+ ],
+ "Lillia": [
+  {
+   "name": "Head_Bud",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/lillia/skins/base/lillia_base/Head_Bud.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/lillia/skins/base/lillia_base_body_tx_cm.png"
+  },
+  {
+   "name": "Lillia_Body_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/lillia/skins/base/lillia_base/Lillia_Body_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/lillia/skins/base/lillia_base_body_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/lillia/skins/base/lillia_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/lillia/skins/base/lillia_base_weapon_tx_cm.png"
+  }
+ ],
+ "MasterYi": [
+  {
+   "name": "MasterYi_Base_MD_MasterYi",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/masteryi/skins/base/masteryi/MasterYi_Base_MD_MasterYi.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/masteryi/skins/base/masteryi_2013_tx_cm.png"
+  }
+ ],
+ "Maokai": [
+  {
+   "name": "Maokai",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/maokai/skins/base/maokai/Maokai.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/maokai/skins/base/maokai_base_2014_tx_cm.png"
+  }
+ ],
+ "Malzahar": [
+  {
+   "name": "lambert2SG2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/malzahar/skins/base/malzahar/lambert2SG2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/malzahar/skins/base/malzahar_tx_cm.png"
+  }
+ ],
+ "Malphite": [
+  {
+   "name": "MAT_malphite",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/malphite/skins/base/malphite/MAT_malphite.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/malphite/skins/base/malphite.png"
+  }
+ ],
+ "Mel": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/mel/skins/base/mel_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/mel/skins/base/mel_base_tx_cm.png"
+  },
+  {
+   "name": "Dress",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/mel/skins/base/mel_base/Dress.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/mel/skins/base/mel_base_tx_cm.png"
+  },
+  {
+   "name": "Sleeve",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/mel/skins/base/mel_base/Sleeve.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/mel/skins/base/mel_base_tx_cm.png"
+  }
+ ],
+ "Mordekaiser": [
+  {
+   "name": "Head",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/mordekaiser/skins/base/mordekaiser_base/Head.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/mordekaiser/skins/base/mordekaiser_base_tx_cm.png"
+  },
+  {
+   "name": "Mace",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/mordekaiser/skins/base/mordekaiser_base/Mace.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/mordekaiser/skins/base/mordekaiser_base_mace_tx_cm.png"
+  },
+  {
+   "name": "Mordekaiser_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/mordekaiser/skins/base/mordekaiser_base/Mordekaiser_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/mordekaiser/skins/base/mordekaiser_base_tx_cm.png"
+  }
+ ],
+ "Morgana": [
+  {
+   "name": "Morgana_Base_Body_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/morgana/skins/base/morgana/Morgana_Base_Body_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/morgana/skins/base/morgana_base_tx_cm.png"
+  },
+  {
+   "name": "wings_closed",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/morgana/skins/base/morgana/wings_closed.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/morgana/skins/base/morgana_base_wings_tx_cm.png"
+  },
+  {
+   "name": "wings_mid_open",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/morgana/skins/base/morgana/wings_mid_open.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/morgana/skins/base/morgana_base_wings_tx_cm.png"
+  }
+ ],
+ "DrMundo": [
+  {
+   "name": "Bag",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/drmundo/skins/base/drmundo_base/Bag.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/drmundo/skins/base/drmundo_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/drmundo/skins/base/drmundo_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/drmundo/skins/base/drmundo_base_tx_cm.png"
+  },
+  {
+   "name": "BodyNormal",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/drmundo/skins/base/drmundo_base/BodyNormal.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/drmundo/skins/base/drmundo_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/drmundo/skins/base/drmundo_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/drmundo/skins/base/drmundo_base_weapon_tx_cm.png"
+  }
+ ],
+ "MissFortune": [
+  {
+   "name": "MissFortune_Base_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/missfortune/skins/base/missfortune/MissFortune_Base_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/missfortune/skins/base/missfortune_base_tx_cm.png"
+  }
+ ],
+ "Milio": [
+  {
+   "name": "Backpack",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/milio_base/Backpack.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/particles/milio_base_backpack_diffuse_rgb_tx.png"
+  },
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/milio_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/milio_base_tx_cm.png"
+  },
+  {
+   "name": "FireBuddy_Eye_Left",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/milio_base/FireBuddy_Eye_Left.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/milio_base_firebuddy_eyes_tx_cm.png"
+  },
+  {
+   "name": "FireBuddy_Eye_Right",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/milio_base/FireBuddy_Eye_Right.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/milio_base_firebuddy_eyes_tx_cm.png"
+  },
+  {
+   "name": "FireBuddy_Mouth",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/milio_base/FireBuddy_Mouth.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/milio/skins/base/milio_base_firebuddy_mouth_tx_cm.png"
+  }
+ ],
+ "Bard": [
+  {
+   "name": "Legs",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/bard/skins/base/bard/Legs.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/bard/skins/base/bard_base_tx_cm.png"
+  }
+ ],
+ "Varus": [
+  {
+   "name": "Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/varus/skins/base/varus/Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/varus/skins/base/varus_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/varus/skins/base/varus/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/varus/skins/base/varus_base_tx_cm.png"
+  }
+ ],
+ "Vi": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/vi/skins/base/vi_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/vi/skins/base/vi_tx_cm.png"
+  }
+ ],
+ "Veigar": [
+  {
+   "name": "riotRig:MAT_veigar",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/veigar/skins/base/veigar/riotRig:MAT_veigar.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/veigar/skins/base/veigar_turnaround_b.png"
+  }
+ ],
+ "Vayne": [
+  {
+   "name": "lambert5SG1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/vayne/skins/base/vayne/lambert5SG1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/vayne/skins/base/vayne_base_tx_cm.png"
+  }
+ ],
+ "Vex": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/vex/skins/base/vex_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/vex/skins/base/vex_main_tx_cm.png"
+  }
+ ],
+ "Belveth": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/belveth/skins/base/belveth_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/belveth/skins/base/belveth_base_main_tx.png"
+  },
+  {
+   "name": "Head",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/belveth/skins/base/belveth_base/Head.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/belveth/skins/base/belveth_base_main_tx.png"
+  }
+ ],
+ "Velkoz": [
+  {
+   "name": "Velkoz_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/velkoz/skins/base/velkoz_base/Velkoz_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/velkoz/skins/base/velkoz_base.png"
+  }
+ ],
+ "Volibear": [
+  {
+   "name": "body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/volibear/skins/base/volibear_base/body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/volibear/skins/base/volibear_base_tx_cm.png"
+  },
+  {
+   "name": "ice_legs",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/volibear/skins/base/volibear_base/ice_legs.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/volibear/skins/base/volibear_base_ice_tx_cm.png"
+  },
+  {
+   "name": "ponytail",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/volibear/skins/base/volibear_base/ponytail.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/volibear/skins/base/volibear_base_tx_cm.png"
+  }
+ ],
+ "Braum": [
+  {
+   "name": "Braum",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/braum/skins/base/braum_base/Braum.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/braum/skins/base/braum_base_tx_cm.png"
+  }
+ ],
+ "Briar": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base_tx_cm.png"
+  },
+  {
+   "name": "Crystal",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base/Crystal.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "HeadBase",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base/HeadBase.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base_tx_cm.png"
+  },
+  {
+   "name": "ShackleBlades",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base/ShackleBlades.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "ShacklePieces",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base/ShacklePieces.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/briar/skins/base/briar_base_weapon_tx_cm.png"
+  }
+ ],
+ "Brand": [
+  {
+   "name": "riotRig:lambert4",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/brand/skins/base/brand/riotRig:lambert4.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/brand/skins/base/brand_base_tx_cm.png"
+  }
+ ],
+ "Vladimir": [
+  {
+   "name": "MAT_Vladimir_d",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/vladimir/skins/base/vladimir/MAT_Vladimir_d.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/vladimir/skins/base/vladimir_base_tx_cm.png"
+  }
+ ],
+ "Blitzcrank": [
+  {
+   "name": "riotRig:MAT_blitzcrank",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/blitzcrank/skins/base/blitzcrank/riotRig:MAT_blitzcrank.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/blitzcrank/skins/base/steamgolem.png"
+  }
+ ],
+ "Viego": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/viego/skins/base/viego_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/viego/skins/base/viego_base_body_tx_cm.png"
+  },
+  {
+   "name": "Crown",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/viego/skins/base/viego_base/Crown.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/viego/skins/base/viego_base_crown_sword_tx_cm.png"
+  },
+  {
+   "name": "Default",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/viego/skins/base/viego_base/Default.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/viego/skins/base/viego_base_body_tx_cm.png"
+  },
+  {
+   "name": "Sword",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/viego/skins/base/viego_base/Sword.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/viego/skins/base/viego_base_crown_sword_tx_cm.png"
+  }
+ ],
+ "Viktor": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/viktor/skins/base/viktor_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/viktor/skins/base/viktor_base_tx_cm.png"
+  },
+  {
+   "name": "Cape",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/viktor/skins/base/viktor_base/Cape.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/viktor/skins/base/viktor_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/viktor/skins/base/viktor_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/viktor/skins/base/viktor_base_weapon_tx_cm.png"
+  }
+ ],
+ "Poppy": [
+  {
+   "name": "Poppy_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/poppy/skins/base/poppy/Poppy_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/poppy/skins/base/poppy_base_tx_cm.png"
+  }
+ ],
+ "Samira": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/samira/skins/base/samira_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/samira/skins/base/samira_base_tx_cm.png"
+  },
+  {
+   "name": "Pistol",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/samira/skins/base/samira_base/Pistol.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/samira/skins/base/samira_base_weapons_tx_cm.png"
+  },
+  {
+   "name": "Revolver",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/samira/skins/base/samira_base/Revolver.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/samira/skins/base/samira_base_weapons_tx_cm.png"
+  },
+  {
+   "name": "Sword",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/samira/skins/base/samira_base/Sword.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/samira/skins/base/samira_base_weapons_tx_cm.png"
+  }
+ ],
+ "Sion": [
+  {
+   "name": "Sion",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sion/skins/base/sion/Sion.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sion/skins/base/sion_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sion/skins/base/sion/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sion/skins/base/sion_base_tx_cm.png"
+  }
+ ],
+ "Sylas": [
+  {
+   "name": "Sylas_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base/Sylas_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base_tx_cm.png"
+  },
+  {
+   "name": "chain_left",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base/chain_left.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base_shackles_tx_cm.png"
+  },
+  {
+   "name": "chain_right",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base/chain_right.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base_shackles_tx_cm.png"
+  },
+  {
+   "name": "gauntlet_left",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base/gauntlet_left.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base_shackles_tx_cm.png"
+  },
+  {
+   "name": "gauntlet_right",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base/gauntlet_right.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sylas/skins/base/sylas_base_shackles_tx_cm.png"
+  }
+ ],
+ "Shaco": [
+  {
+   "name": "riotRig:MAT_shaco",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/shaco/skins/base/shaco/riotRig:MAT_shaco.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/shaco/skins/base/jester.png"
+  }
+ ],
+ "Senna": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/senna/skins/base/senna_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/senna/skins/base/senna_base_body_tx_cm.png"
+  },
+  {
+   "name": "Gun_Barrel_Black",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/senna/skins/base/senna_base/Gun_Barrel_Black.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/senna/skins/base/senna_base_gun_tx_cm.png"
+  },
+  {
+   "name": "Gun_Barrel_White",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/senna/skins/base/senna_base/Gun_Barrel_White.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/senna/skins/base/senna_base_gun_tx_cm.png"
+  },
+  {
+   "name": "Gun_Handle",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/senna/skins/base/senna_base/Gun_Handle.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/senna/skins/base/senna_base_gun_tx_cm.png"
+  }
+ ],
+ "Seraphine": [
+  {
+   "name": "Body_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/seraphine/skins/base/seraphine_base/Body_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/seraphine/skins/base/seraphine_base_body_tx_cm.png"
+  },
+  {
+   "name": "Hair",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/seraphine/skins/base/seraphine_base/Hair.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/seraphine/skins/base/seraphine_base_hair_tx_cm.png"
+  }
+ ],
+ "Sejuani": [
+  {
+   "name": "Sejuani_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sejuani/skins/base/sejuani/Sejuani_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sejuani/skins/base/sejuani_base_tx_cm.png"
+  }
+ ],
+ "Sett": [
+  {
+   "name": "Sett_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sett/skins/base/sett/Sett_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sett/skins/base/sett_base_tx_cm.png"
+  }
+ ],
+ "Sona": [
+  {
+   "name": "Base_Texture1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sona/skins/base/sona/Base_Texture1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sona/skins/base/sona_base_tx_cm.png"
+  },
+  {
+   "name": "lambert1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sona/skins/base/sona/lambert1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sona/skins/base/sona_base_tx_cm.png"
+  }
+ ],
+ "Soraka": [
+  {
+   "name": "soraka_base",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/soraka/skins/base/soraka/soraka_base.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/soraka/skins/base/soraka_base_tx_cm.png"
+  }
+ ],
+ "Shen": [
+  {
+   "name": "Shen_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/shen/skins/base/shen/Shen_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/shen/skins/base/shen_base_tx_cm.png"
+  }
+ ],
+ "Shyvana": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/shyvana/skins/base/shyvana_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/shyvana/skins/base/shyvana_base_tx_cm.png"
+  },
+  {
+   "name": "Tail",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/shyvana/skins/base/shyvana_base/Tail.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/shyvana/skins/base/shyvana_base_tx_cm.png"
+  }
+ ],
+ "Smolder": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/smolder/skins/base/smolder_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/smolder/skins/base/smolder_base_tx_cm.png"
+  },
+  {
+   "name": "Eyes",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/smolder/skins/base/smolder_base/Eyes.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/smolder/skins/base/smolder_base_tx_cm.png"
+  },
+  {
+   "name": "Mouth",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/smolder/skins/base/smolder_base/Mouth.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/smolder/skins/base/smolder_base_tx_cm.png"
+  }
+ ],
+ "Swain": [
+  {
+   "name": "Swain_Arm_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/swain/skins/base/swain/Swain_Arm_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/swain/skins/base/swain_base_tx_cm.png"
+  },
+  {
+   "name": "Swain_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/swain/skins/base/swain/Swain_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/swain/skins/base/swain_base_tx_cm.png"
+  }
+ ],
+ "Skarner": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/skarner/skins/base/skarner_rework_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/skarner/skins/base/skarner_rework_base_tx_cm.png"
+  },
+  {
+   "name": "Claws",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/skarner/skins/base/skarner_rework_base/Claws.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/skarner/skins/base/skarner_rework_base_tx_cm.png"
+  }
+ ],
+ "Sivir": [
+  {
+   "name": "pasted__pasted__Sivir_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/sivir/skins/base/sivir/pasted__pasted__Sivir_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/sivir/skins/base/sivir.png"
+  }
+ ],
+ "XinZhao": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/xinzhao/skins/base/xinzhaorework_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/xinzhao/skins/base/xinzhaorework_base_tx_cm.png"
+  },
+  {
+   "name": "Hair",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/xinzhao/skins/base/xinzhaorework_base/Hair.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/xinzhao/skins/base/xinzhaorework_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/xinzhao/skins/base/xinzhaorework_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/xinzhao/skins/base/xinzhaorework_base_weapon_tx_cm.png"
+  }
+ ],
+ "Syndra": [
+  {
+   "name": "Sym_base_MD_lambert2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/syndra/skins/base/syndra/Sym_base_MD_lambert2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/syndra/skins/base/syndra_base_tx_cm.png"
+  }
+ ],
+ "Singed": [
+  {
+   "name": "Singed",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/singed/skins/base/singed/Singed.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/singed/skins/base/singed_tx_cm.png"
+  }
+ ],
+ "Thresh": [
+  {
+   "name": "ChainWarden_Base_Mesh_Material10",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/thresh/skins/base/thresh/ChainWarden_Base_Mesh_Material10.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/thresh/skins/base/thresh_base_tx_cm.png"
+  }
+ ],
+ "Ahri": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ahri/skins/base/ahri_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ahri/skins/base/ahri_base_tx_cm.png"
+  },
+  {
+   "name": "Eyes",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ahri/skins/base/ahri_base/Eyes.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ahri/skins/base/ahri_base_tx_cm.png"
+  },
+  {
+   "name": "Tails",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ahri/skins/base/ahri_base/Tails.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ahri/skins/base/ahri_base_tails_tx_cm.png"
+  }
+ ],
+ "Amumu": [
+  {
+   "name": "riotRig:SadMummy1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/amumu/skins/base/amumu/riotRig:SadMummy1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/amumu/skins/base/sadmummy.png"
+  }
+ ],
+ "AurelionSol": [
+  {
+   "name": "AurelionSol_Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aurelionsol/skins/base/aurelionsol/AurelionSol_Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aurelionsol/skins/base/aurelionsol_body_tx_cm.png"
+  },
+  {
+   "name": "AurelionSol_BodyLower",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aurelionsol/skins/base/aurelionsol/AurelionSol_BodyLower.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aurelionsol/skins/base/aurelionsol_body_tx_cm.png"
+  }
+ ],
+ "Ivern": [
+  {
+   "name": "Ivern_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ivern/skins/base/ivern_base/Ivern_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ivern/skins/base/ivern_base_tx_cm.png"
+  }
+ ],
+ "Azir": [
+  {
+   "name": "Azir_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/azir/skins/base/azir/Azir_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/azir/skins/base/azir_base_tx_cm.png"
+  }
+ ],
+ "Akali": [
+  {
+   "name": "Akali_Base_Body_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali/Akali_Base_Body_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali_base_tx_cm.png"
+  },
+  {
+   "name": "kama_grip",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali/kama_grip.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "kama_left",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali/kama_left.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "kunai_hand",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali/kunai_hand.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "mask",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali/mask.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akali/skins/base/akali_base_tx_cm.png"
+  }
+ ],
+ "Akshan": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base_tx_cm.png"
+  },
+  {
+   "name": "Boomerang",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base/Boomerang.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Hair",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base/Hair.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base_tx_cm.png"
+  },
+  {
+   "name": "Hook",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base/Hook.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/akshan/skins/base/akshan_base_weapon_tx_cm.png"
+  }
+ ],
+ "Aatrox": [
+  {
+   "name": "Banner",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aatrox/skins/base/aatrox/Banner.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aatrox/skins/base/particles/aatrox_base_i_banner_color.png"
+  },
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aatrox/skins/base/aatrox/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aatrox/skins/base/aatrox_base_tx_cm.png"
+  },
+  {
+   "name": "Shoulder",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aatrox/skins/base/aatrox/Shoulder.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aatrox/skins/base/aatrox_base_tx_cm.png"
+  },
+  {
+   "name": "Sword",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aatrox/skins/base/aatrox/Sword.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aatrox/skins/base/aatrox_base_sword_tx_cm.png"
+  }
+ ],
+ "Aphelios": [
+  {
+   "name": "Aphelios_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios/Aphelios_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios_base_tx_cm.png"
+  },
+  {
+   "name": "calibrum",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios/calibrum.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios_base_guns_tx_cm.png"
+  },
+  {
+   "name": "crescendum",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios/crescendum.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios_base_guns_tx_cm.png"
+  },
+  {
+   "name": "gravitum",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios/gravitum.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios_base_guns_tx_cm.png"
+  },
+  {
+   "name": "infernum",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios/infernum.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios_base_guns_tx_cm.png"
+  },
+  {
+   "name": "scarf",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios/scarf.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios_base_tx_cm.png"
+  },
+  {
+   "name": "severum",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios/severum.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aphelios/skins/base/aphelios_base_guns_tx_cm.png"
+  }
+ ],
+ "Alistar": [
+  {
+   "name": "Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/alistar/skins/base/alistar/Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/alistar/skins/base/alistar_base_tx_cm.png"
+  }
+ ],
+ "Ambessa": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ambessa/skins/base/ambessa_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ambessa/skins/base/ambessa_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ambessa/skins/base/ambessa_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ambessa/skins/base/ambessa_base_weapon_tx_cm.png"
+  }
+ ],
+ "Annie": [
+  {
+   "name": "AnnieBase_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/annie/skins/base/annie_2012/AnnieBase_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/annie/skins/base/annie_base_2012_cm.png"
+  }
+ ],
+ "Anivia": [
+  {
+   "name": "MAT_anivia_base",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/anivia/skins/base/anivia/MAT_anivia_base.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/anivia/skins/base/cryophoenix.png"
+  }
+ ],
+ "Ashe": [
+  {
+   "name": "ashe_base_2011_MD_lambert2SG1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ashe/skins/base/ashe/ashe_base_2011_MD_lambert2SG1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ashe/skins/base/ashe_base_2011_tx_cm.png"
+  }
+ ],
+ "Yasuo": [
+  {
+   "name": "Yasuo_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yasuo/skins/base/yasuo/Yasuo_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yasuo/skins/base/yasuo_base_tx_cm.png"
+  },
+  {
+   "name": "Yasuo_Base_Weapon_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yasuo/skins/base/yasuo/Yasuo_Base_Weapon_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yasuo/skins/base/yasuo_base_tx_cm.png"
+  }
+ ],
+ "Ekko": [
+  {
+   "name": "PunkGenius_Geo_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ekko/skins/base/ekko/PunkGenius_Geo_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ekko/skins/base/ekko_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon_BackGlass_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ekko/skins/base/ekko/Weapon_BackGlass_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ekko/skins/base/ekko_glass_tx_cm.png"
+  }
+ ],
+ "Elise": [
+  {
+   "name": "SpiderQueen_base_Proxy_MD_lambert2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/elise/skins/base/elise/SpiderQueen_base_Proxy_MD_lambert2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/elise/skins/base/elise_base_proxy_tx_cm.png"
+  }
+ ],
+ "MonkeyKing": [
+  {
+   "name": "riotRig:MAT_monkeyking",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/monkeyking/skins/base/monkeyking/riotRig:MAT_monkeyking.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/monkeyking/skins/base/monkeyking_base_tx_cm_v02.png"
+  }
+ ],
+ "Aurora": [
+  {
+   "name": "Base",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aurora/skins/base/aurora_base/Base.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aurora/skins/base/aurora_base_tx_cm.png"
+  },
+  {
+   "name": "Hat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aurora/skins/base/aurora_base/Hat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aurora/skins/base/aurora_base_tx_cm.png"
+  },
+  {
+   "name": "Legs",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aurora/skins/base/aurora_base/Legs.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aurora/skins/base/aurora_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/aurora/skins/base/aurora_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/aurora/skins/base/aurora_base_weapon_tx_cm.png"
+  }
+ ],
+ "Ornn": [
+  {
+   "name": "Ornn_Base_Anvil_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ornn/skins/base/ornn/Ornn_Base_Anvil_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ornn/skins/base/ornn_base_tx_cm.png"
+  },
+  {
+   "name": "Ornn_Base_Hammer_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ornn/skins/base/ornn/Ornn_Base_Hammer_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ornn/skins/base/ornn_base_tx_cm.png"
+  },
+  {
+   "name": "Ornn_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ornn/skins/base/ornn/Ornn_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ornn/skins/base/ornn_base_tx_cm.png"
+  }
+ ],
+ "Orianna": [
+  {
+   "name": "lambert2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/orianna/skins/base/orianna/lambert2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/particles/orianna_base_tx_cm.png"
+  }
+ ],
+ "Olaf": [
+  {
+   "name": "MAT_olaf",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/olaf/skins/base/olaf/MAT_olaf.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/olaf/skins/base/olaf.png"
+  }
+ ],
+ "Yone": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base_tx_cm.png"
+  },
+  {
+   "name": "GhostKatana",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base/GhostKatana.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base_swords_tx_cm.png"
+  },
+  {
+   "name": "GhostKatana_Smear",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base/GhostKatana_Smear.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/streak_red_tx_cm.png"
+  },
+  {
+   "name": "Katana",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base/Katana.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base_swords_tx_cm.png"
+  },
+  {
+   "name": "Katana_Smear",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base/Katana_Smear.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/streak_white_tx_cm.png"
+  },
+  {
+   "name": "Sheath",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base/Sheath.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base_swords_tx_cm.png"
+  },
+  {
+   "name": "Skirt",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base/Skirt.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base_tx_cm.png"
+  },
+  {
+   "name": "Skirt_Inner",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base/Skirt_Inner.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yone/skins/base/yone_base_tx_cm.png"
+  }
+ ],
+ "Yorick": [
+  {
+   "name": "Yorick_Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yorick/skins/base/yorick/Yorick_Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yorick/skins/base/yorick1_base_cm_tx.png"
+  }
+ ],
+ "Udyr": [
+  {
+   "name": "Arms",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/udyr/skins/base/udyr_base/Arms.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/udyr/skins/base/udyr_base_main_tx_cm.png"
+  },
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/udyr/skins/base/udyr_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/udyr/skins/base/udyr_base_main_tx_cm.png"
+  },
+  {
+   "name": "NormalHair",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/udyr/skins/base/udyr_base/NormalHair.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/udyr/skins/base/udyr_base_main_tx_cm.png"
+  },
+  {
+   "name": "Tattoo",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/udyr/skins/base/udyr_base/Tattoo.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/udyr/skins/base/udyr_base_main_tx_cm.png"
+  }
+ ],
+ "Urgot": [
+  {
+   "name": "Urgot_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/urgot/skins/base/urgot_base/Urgot_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/urgot/skins/base/urgot_base.png"
+  }
+ ],
+ "Warwick": [
+  {
+   "name": "Warwick_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/warwick/skins/base/warwick/Warwick_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/warwick/skins/base/warwick_base_cm_tx.png"
+  }
+ ],
+ "Yunara": [
+  {
+   "name": "Bead_1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base/Bead_1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Bead_2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base/Bead_2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Bead_3",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base/Bead_3.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Bead_4",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base/Bead_4.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Bead_5",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base/Bead_5.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base_tx_cm.png"
+  },
+  {
+   "name": "Pants",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base/Pants.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yunara/skins/base/yunara_base_tx_cm.png"
+  }
+ ],
+ "Yuumi": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yuumi/skins/base/yuumi_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yuumi/skins/base/yuumi_base_tx_tintcolor_cm.png"
+  },
+  {
+   "name": "Book_Cover",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yuumi/skins/base/yuumi_base/Book_Cover.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yuumi/skins/base/yuumi_book_tx_tintcolor_cm.png"
+  },
+  {
+   "name": "Book_Page",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/yuumi/skins/base/yuumi_base/Book_Page.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/yuumi/skins/base/yuumi_book_tx_tintcolor_cm.png"
+  }
+ ],
+ "Irelia": [
+  {
+   "name": "Irelia_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/irelia/skins/base/irelia_base/Irelia_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/irelia/skins/base/irelia_base_tx_cm.png"
+  },
+  {
+   "name": "Irelia_Skin05_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/irelia/skins/base/irelia_base/Irelia_Skin05_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/irelia/skins/base/irelia_base_tx_cm.png"
+  },
+  {
+   "name": "blades",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/irelia/skins/base/irelia_base/blades.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/irelia/skins/base/irelia_base_blades_tx_cm.png"
+  }
+ ],
+ "Evelynn": [
+  {
+   "name": "Eve_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/evelynn/skins/base/evelynn/Eve_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/evelynn/skins/base/evelynn_base_cm_tx3_v03.png"
+  }
+ ],
+ "Ezreal": [
+  {
+   "name": "Ezreal_Base_Gauntlet_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ezreal/skins/base/ezreal_base/Ezreal_Base_Gauntlet_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ezreal/skins/base/ezreal_base_tx_cm.png"
+  },
+  {
+   "name": "Ezreal_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ezreal/skins/base/ezreal_base/Ezreal_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ezreal/skins/base/ezreal_base_tx_cm.png"
+  },
+  {
+   "name": "ez_body_exp_Ezreal_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ezreal/skins/base/ezreal_base/ez_body_exp_Ezreal_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ezreal/skins/base/ezreal_base_tx_cm.png"
+  }
+ ],
+ "Illaoi": [
+  {
+   "name": "Tentacle_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/illaoi/skins/base/illaoi/Tentacle_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/illaoi/skins/base/illaoi_base_tantacles_tx_cm.png"
+  },
+  {
+   "name": "base_mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/illaoi/skins/base/illaoi/base_mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/illaoi/skins/base/illaoi_base_tx_cm.png"
+  }
+ ],
+ "JarvanIV": [
+  {
+   "name": "lambert3",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/jarvaniv/skins/base/jarvaniv/lambert3.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/jarvaniv/skins/base/jarvaniv_base_tx_cm.png"
+  }
+ ],
+ "Xayah": [
+  {
+   "name": "Xayah_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/xayah/skins/base/xayah_base/Xayah_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/xayah/skins/base/xayah_base_tx_cm.png"
+  },
+  {
+   "name": "Xayah_Base_Weapon_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/xayah/skins/base/xayah_base/Xayah_Base_Weapon_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/xayah/skins/base/xayah_base_tx_cm.png"
+  },
+  {
+   "name": "Xayah_Base_Wing_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/xayah/skins/base/xayah_base/Xayah_Base_Wing_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/xayah/skins/base/xayah_base_wing_tx_cm.png"
+  }
+ ],
+ "Zyra": [
+  {
+   "name": "lambert2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zyra/skins/base/zyra/lambert2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zyra/zyra_base_tx_cm.png"
+  }
+ ],
+ "Zac": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zac/skins/base/zac_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zac/skins/base/zac_base_tx_cm.png"
+  },
+  {
+   "name": "Legs",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zac/skins/base/zac_base/Legs.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zac/skins/base/zac_base_tx_cm.png"
+  }
+ ],
+ "Zaahen": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zaahen/skins/base/zaahen_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zaahen/skins/base/zaahen_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zaahen/skins/base/zaahen_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zaahen/skins/base/zaahen_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Wings",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zaahen/skins/base/zaahen_base/Wings.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zaahen/skins/base/zaahen_base_weapon_tx_cm.png"
+  }
+ ],
+ "Janna": [
+  {
+   "name": "janna_base_shader",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/janna/skins/base/janna/janna_base_shader.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/janna/skins/base/janna_base_tx_cm.png"
+  }
+ ],
+ "Jax": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/jax/skins/base/jax_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/jax/skins/base/jax_base_body_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/jax/skins/base/jax_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/jax/skins/base/jax_base_weapon_tx_cm.png"
+  }
+ ],
+ "Zed": [
+  {
+   "name": "lambert4",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zed/skins/base/zed/lambert4.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zed/skins/base/zed_base_tx_cm.png"
+  }
+ ],
+ "Xerath": [
+  {
+   "name": "xarin_base_MD_v05_lambert2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/xerath/skins/base/xerath/xarin_base_MD_v05_lambert2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/xerath/skins/base/xerath_base_tx_cm.png"
+  }
+ ],
+ "Zeri": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zeri/skins/base/zeri_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zeri/skins/base/zeri_base_tx_cm.png"
+  },
+  {
+   "name": "Gun",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zeri/skins/base/zeri_base/Gun.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zeri/skins/base/zeri_gun_tx_cm.png"
+  },
+  {
+   "name": "Hair",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zeri/skins/base/zeri_base/Hair.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zeri/skins/base/zeri_base_tx_cm.png"
+  },
+  {
+   "name": "Shoes",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zeri/skins/base/zeri_base/Shoes.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zeri/skins/base/zeri_base_tx_cm.png"
+  }
+ ],
+ "Jayce": [
+  {
+   "name": "MAT_Jayce",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/jayce/skins/base/jayce/MAT_Jayce.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/jayce/skins/base/jayce_base_melee_tx_cm.png"
+  }
+ ],
+ "Zoe": [
+  {
+   "name": "Zoe_Base_Hair_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zoe/skins/base/zoe_base/Zoe_Base_Hair_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zoe/skins/base/zoe_base_hair_tx_cm.png"
+  },
+  {
+   "name": "Zoe_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zoe/skins/base/zoe_base/Zoe_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zoe/skins/base/zoe_base_tx_cm.png"
+  }
+ ],
+ "Ziggs": [
+  {
+   "name": "lambert1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ziggs/skins/base/ziggs/lambert1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ziggs/skins/base/ziggs_base_tx_cm.png"
+  }
+ ],
+ "Jhin": [
+  {
+   "name": "base_mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/jhin/skins/base/jhin/base_mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/jhin/skins/base/jhin_base_tx_cm.png"
+  }
+ ],
+ "Zilean": [
+  {
+   "name": "MAT_zilean",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/zilean/skins/base/zilean/MAT_zilean.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/zilean/skins/base/chronokeeper.png"
+  }
+ ],
+ "Jinx": [
+  {
+   "name": "Jinx_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/jinx/skins/base/jinx/Jinx_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/jinx/skins/base/jinx_base_tx_cm.png"
+  }
+ ],
+ "Chogath": [
+  {
+   "name": "riotRig:lambert4",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/chogath/skins/base/chogath/riotRig:lambert4.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/chogath/skins/base/greenterror.png"
+  }
+ ],
+ "Karma": [
+  {
+   "name": "karma_base_body_mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/karma/skins/base/karma_2012/karma_base_body_mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/karma/skins/base/karma_base_2012_cm.png"
+  }
+ ],
+ "Camille": [
+  {
+   "name": "Camille_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/camille/skins/base/camille/Camille_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/camille/skins/base/camille_base_tx_cm.png"
+  }
+ ],
+ "Kassadin": [
+  {
+   "name": "Kassadin_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kassadin/skins/base/kassadin/Kassadin_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kassadin/skins/base/kassadin_base_tx_cm.png"
+  }
+ ],
+ "Karthus": [
+  {
+   "name": "Karthus",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/karthus/skins/base/karthus/Karthus.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/karthus/skins/base/karthus_base_tx_cm.png"
+  },
+  {
+   "name": "Karthus_Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/karthus/skins/base/karthus/Karthus_Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/karthus/skins/base/karthus_base_tx_cm.png"
+  },
+  {
+   "name": "Karthus_Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/karthus/skins/base/karthus/Karthus_Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/karthus/skins/base/karthus_base_tx_cm.png"
+  }
+ ],
+ "Cassiopeia": [
+  {
+   "name": "blinn1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/cassiopeia/skins/base/cassiopeia/blinn1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/cassiopeia/skins/base/cassiopeia_base_tx_cm.png"
+  }
+ ],
+ "Kaisa": [
+  {
+   "name": "Kaisa_Body_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kaisa/skins/base/kaisa_base/Kaisa_Body_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kaisa/skins/base/kaisa_base_tx_cm.png"
+  },
+  {
+   "name": "Kaisa_Chest_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kaisa/skins/base/kaisa_base/Kaisa_Chest_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kaisa/skins/base/kaisa_base_tx_cm.png"
+  },
+  {
+   "name": "Kaisa_Membrane_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kaisa/skins/base/kaisa_base/Kaisa_Membrane_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kaisa/skins/base/kaisa_base_tx_cm.png"
+  },
+  {
+   "name": "Kaisa_Q1_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kaisa/skins/base/kaisa_base/Kaisa_Q1_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kaisa/skins/base/kaisa_base_tx_cm.png"
+  }
+ ],
+ "Khazix": [
+  {
+   "name": "Khazix_base_MD_teek_base_MD_teek",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/khazix/skins/base/khazix_base/Khazix_base_MD_teek_base_MD_teek.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/khazix/skins/base/khazix_base_cm_tx.png"
+  }
+ ],
+ "Katarina": [
+  {
+   "name": "Katarina_Base_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/katarina/skins/base/katarina/Katarina_Base_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/katarina/skins/base/katarina_base_2012_tx_cm.png"
+  },
+  {
+   "name": "mesh_katarina_base_2012_MD_v01_katarina_base_material1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/katarina/skins/base/katarina/mesh_katarina_base_2012_MD_v01_katarina_base_material1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/katarina/skins/base/katarina_base_2012_tx_cm.png"
+  }
+ ],
+ "Kalista": [
+  {
+   "name": "Kalista",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kalista/skins/base/kalista/Kalista.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kalista/skins/base/kalista_base_tx_cm.png"
+  },
+  {
+   "name": "Spear",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kalista/skins/base/kalista/Spear.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kalista/skins/base/kalista_spearsubmesh_tx_cm.png"
+  }
+ ],
+ "Kennen": [
+  {
+   "name": "Kennen_Base_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kennen/skins/base/kennen/Kennen_Base_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kennen/skins/base/kennen.png"
+  }
+ ],
+ "Caitlyn": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/caitlyn/skins/base/caitlyn_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/caitlyn/skins/base/caitlyn_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/caitlyn/skins/base/caitlyn_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/caitlyn/skins/base/caitlyn_base_tx_cm.png"
+  }
+ ],
+ "Kayn": [
+  {
+   "name": "Kayn_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kayn/skins/base/kayn/Kayn_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kayn/skins/base/kayn_base_tx_cm.png"
+  }
+ ],
+ "Kayle": [
+  {
+   "name": "Kayle_Base_Body_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle/Kayle_Base_Body_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle_base_tx_cm.png"
+  },
+  {
+   "name": "level1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle/level1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle_base_tx_cm.png"
+  },
+  {
+   "name": "sword_blade_combined",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle/sword_blade_combined.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle_base_sword_tx_cm.png"
+  },
+  {
+   "name": "sword_hilt_combined",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle/sword_hilt_combined.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle_base_sword_tx_cm.png"
+  },
+  {
+   "name": "wings_up",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle/wings_up.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kayle/skins/base/kayle_base_wings_tx_cm.png"
+  }
+ ],
+ "KogMaw": [
+  {
+   "name": "riotRig:MAT_KOGMAW",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kogmaw/skins/base/kogmaw/riotRig:MAT_KOGMAW.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kogmaw/skins/base/kogmaw_base_tx_cm.png"
+  }
+ ],
+ "Corki": [
+  {
+   "name": "Corki_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/corki/skins/base/corki/Corki_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/corki/skins/base/corki.png"
+  }
+ ],
+ "Quinn": [
+  {
+   "name": "Quinn_Base_Body_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/quinn/skins/base/quinn_base/Quinn_Base_Body_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/quinn/skins/base/quinn_base_tx_cm.png"
+  }
+ ],
+ "KSante": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base_tx_cm.png"
+  },
+  {
+   "name": "LWeaponBlade",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base/LWeaponBlade.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base_weapons_tx_cm.png"
+  },
+  {
+   "name": "LWeaponShield",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base/LWeaponShield.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base_weapons_tx_cm.png"
+  },
+  {
+   "name": "RWeaponBlade",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base/RWeaponBlade.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base_weapons_tx_cm.png"
+  },
+  {
+   "name": "RWeaponShield",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base/RWeaponShield.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base_weapons_tx_cm.png"
+  },
+  {
+   "name": "Teeth",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base/Teeth.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/ksante/skins/base/ksante_base_weapons_tx_cm.png"
+  }
+ ],
+ "Kled": [
+  {
+   "name": "KledMount_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kled/skins/base/kled/KledMount_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kled/skins/base/kledmount_base_tx_cm.png"
+  },
+  {
+   "name": "KledRider_base_mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kled/skins/base/kled/KledRider_base_mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kled/skins/base/kledrider_base_tx_cm.png"
+  }
+ ],
+ "Qiyana": [
+  {
+   "name": "Qiyana_Base_Body_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/qiyana/skins/base/qiyana/Qiyana_Base_Body_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/qiyana/skins/base/qiyana_base_tx_cm.png"
+  },
+  {
+   "name": "weapon_default",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/qiyana/skins/base/qiyana/weapon_default.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/qiyana/skins/base/qiyana_base_weapon_tx_cm.png"
+  }
+ ],
+ "Kindred": [
+  {
+   "name": "Lamb_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/kindred/skins/base/kindred_base/Lamb_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/kindred/skins/base/kindred_base_tx_cm.png"
+  }
+ ],
+ "Taric": [
+  {
+   "name": "Taric",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/taric/skins/base/taric/Taric.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/taric/skins/base/taric_base_tx_cm.png"
+  }
+ ],
+ "Talon": [
+  {
+   "name": "lambert5",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/talon/skins/base/talon/lambert5.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/talon/skins/base/talon_base_tx_cm.png"
+  }
+ ],
+ "Taliyah": [
+  {
+   "name": "body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/taliyah/skins/base/taliyah_base/body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/taliyah/skins/base/taliyah_base_tx_cm.png"
+  }
+ ],
+ "TahmKench": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/tahmkench/skins/base/tahmkench_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/tahmkench/skins/base/tahmkench_base_tx_cm.png"
+  }
+ ],
+ "Trundle": [
+  {
+   "name": "Trundle_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/trundle/skins/base/trundle/Trundle_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/trundle/skins/base/trundle_base_tx_cm.png"
+  }
+ ],
+ "Tristana": [
+  {
+   "name": "Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/tristana/skins/base/tristana/Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/tristana/skins/base/tristana_tx_cm.png"
+  }
+ ],
+ "Tryndamere": [
+  {
+   "name": "lambert1",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/tryndamere/skins/base/tryndamere/lambert1.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/tryndamere/skins/base/tryndamere_base2011_tx_cm.png"
+  },
+  {
+   "name": "riotRig:tryndamere_base2011_MD_v05_lambert3",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/tryndamere/skins/base/tryndamere/riotRig:tryndamere_base2011_MD_v05_lambert3.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/tryndamere/skins/base/tryndamere_base2011_tx_cm.png"
+  }
+ ],
+ "TwistedFate": [
+  {
+   "name": "tw",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/twistedfate/skins/base/twistedfate2012/tw.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/twistedfate/skins/base/twistedfate_base_2012_cm.png"
+  }
+ ],
+ "Twitch": [
+  {
+   "name": "pasted__twitch",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/twitch/skins/base/twitch/pasted__twitch.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/twitch/skins/base/twitch_base_tx_cm.png"
+  }
+ ],
+ "Teemo": [
+  {
+   "name": "Bag",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/teemo/skins/base/teemo_base/Bag.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/teemo/skins/base/teemo_base_tx_cm.png"
+  },
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/teemo/skins/base/teemo_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/teemo/skins/base/teemo_base_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/teemo/skins/base/teemo_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/teemo/skins/base/teemo_base_tx_cm.png"
+  }
+ ],
+ "Pyke": [
+  {
+   "name": "Pyke_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pyke/skins/base/pyke_base/Pyke_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pyke/skins/base/pyke_base_tx_cm.png"
+  },
+  {
+   "name": "Pyke_Base_Scroll_Onbody_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pyke/skins/base/pyke_base/Pyke_Base_Scroll_Onbody_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pyke/skins/base/pyke_base_tx_cm.png"
+  },
+  {
+   "name": "Pyke_Base_Weapon_A_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pyke/skins/base/pyke_base/Pyke_Base_Weapon_A_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pyke/skins/base/pyke_base_tx_cm.png"
+  }
+ ],
+ "Pantheon": [
+  {
+   "name": "Cape",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base/Cape.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base_cape_tx_cm.png"
+  },
+  {
+   "name": "HeadHelmet",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base/HeadHelmet.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base_tx_cm.png"
+  },
+  {
+   "name": "Helmet",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base/Helmet.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base_tx_cm.png"
+  },
+  {
+   "name": "L_Arm",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base/L_Arm.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base_tx_cm.png"
+  },
+  {
+   "name": "L_Arm_Only",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base/L_Arm_Only.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base_tx_cm.png"
+  },
+  {
+   "name": "Pantheon_Base_Mat",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base/Pantheon_Base_Mat.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base_tx_cm.png"
+  },
+  {
+   "name": "Shield",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base/Shield.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base_tx_cm.png"
+  },
+  {
+   "name": "Spear",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base/Spear.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/pantheon/skins/base/pantheon_base_tx_cm.png"
+  }
+ ],
+ "Fiddlesticks": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/fiddlesticks/skins/base/fiddlesticks_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/fiddlesticks/skins/base/fiddlesticks_base_body_tx_cm.png"
+  },
+  {
+   "name": "Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/fiddlesticks/skins/base/fiddlesticks_base/Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/fiddlesticks/skins/base/fiddlesticks_base_weapon_tx_cm.png"
+  }
+ ],
+ "Fiora": [
+  {
+   "name": "Fiora_Base_MAT",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/fiora/skins/base/fiora/Fiora_Base_MAT.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/fiora/skins/base/fiora_base_tx_cm.png"
+  }
+ ],
+ "Fizz": [
+  {
+   "name": "MAT_fizz_base2",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/fizz/skins/base/fizz/MAT_fizz_base2.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/fizz/skins/base/fizz_base_tx_cm.png"
+  }
+ ],
+ "Heimerdinger": [
+  {
+   "name": "Heimerdinger_Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger/Heimerdinger_Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger_base_tx_cm.png"
+  },
+  {
+   "name": "Heimerdinger_L_Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger/Heimerdinger_L_Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger_base_tx_cm.png"
+  },
+  {
+   "name": "Heimerdinger_R_Weapon",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger/Heimerdinger_R_Weapon.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger_base_tx_cm.png"
+  },
+  {
+   "name": "Heimerdinger_Rocket",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger/Heimerdinger_Rocket.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger_base_tx_cm.png"
+  },
+  {
+   "name": "Heimerdinger_Rocket_Holder",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger/Heimerdinger_Rocket_Holder.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/heimerdinger/skins/base/heimerdinger_base_tx_cm.png"
+  }
+ ],
+ "Hecarim": [
+  {
+   "name": "lambert4",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/hecarim/skins/base/hecarim/lambert4.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/hecarim/skins/base/hecarim_base_tx_cm.png"
+  }
+ ],
+ "Hwei": [
+  {
+   "name": "Body",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/hwei/skins/base/hwei_base/Body.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/hwei/skins/base/hwei_base_tx_cm.png"
+  },
+  {
+   "name": "Brush",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/hwei/skins/base/hwei_base/Brush.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/hwei/skins/base/hwei_base_weapon_tx_cm.png"
+  },
+  {
+   "name": "Hair",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/hwei/skins/base/hwei_base/Hair.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/hwei/skins/base/hwei_base_tx_cm.png"
+  },
+  {
+   "name": "PaletteA",
+   "obj": "https://raw.communitydragon.org/latest/game/assets/characters/hwei/skins/base/hwei_base/PaletteA.obj",
+   "tex": "https://raw.communitydragon.org/latest/game/assets/characters/hwei/skins/base/hwei_base_weapon_tx_cm.png"
+  }
+ ]
+}

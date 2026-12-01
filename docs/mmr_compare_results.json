@@ -1,0 +1,168 @@
+{
+ "date": "2026-10-22",
+ "top_k": 6,
+ "fetch_k": 20,
+ "lambda": 0.5,
+ "cases": [
+  {
+   "item_id": "Jinx",
+   "question": "징크스의 과거와 자운에서 겪은 일을 알려줘",
+   "similarity": {
+    "evidence": [
+     "(universe) 징크스 배경 이야기 #3",
+     "(universe) 징크스 배경 이야기 #0",
+     "(universe) 징크스 배경 이야기 #1",
+     "(universe) 징크스 배경 이야기 #2",
+     "(wiki) 리그 오브 레전드의 등장인물 #49",
+     "(patch) 26.21 패치 노트 — 징크스 #0"
+    ],
+    "distinct_docs": 3,
+    "adjacent_pairs": 3,
+    "redundancy": 0.437,
+    "relevance": 0.416
+   },
+   "mmr": {
+    "evidence": [
+     "(universe) 징크스 배경 이야기 #3",
+     "(universe) 징크스 배경 이야기 #0",
+     "(patch) 26.21 패치 노트 — 징크스 #0",
+     "(universe) 자운 (지역) #0",
+     "(wiki) 리그 오브 레전드의 등장인물 #18",
+     "(wiki) 리그 오브 레전드의 등장인물 #51"
+    ],
+    "distinct_docs": 4,
+    "adjacent_pairs": 0,
+    "redundancy": 0.288,
+    "relevance": 0.355
+   }
+  },
+  {
+   "item_id": "Ahri",
+   "question": "아리의 배경 이야기와 출신 지역 아이오니아는 어떤 곳이야?",
+   "similarity": {
+    "evidence": [
+     "(universe) 아리 배경 이야기 #0",
+     "(universe) 아이오니아 (지역) #0",
+     "(universe) 아리 배경 이야기 #3",
+     "(universe) 아리 배경 이야기 #2",
+     "(universe) 아리 배경 이야기 #1",
+     "(wiki) 한국의 구미호 #39"
+    ],
+    "distinct_docs": 3,
+    "adjacent_pairs": 3,
+    "redundancy": 0.411,
+    "relevance": 0.423
+   },
+   "mmr": {
+    "evidence": [
+     "(universe) 아리 배경 이야기 #0",
+     "(universe) 아이오니아 (지역) #0",
+     "(universe) 아리 배경 이야기 #3",
+     "(wiki) 한국의 구미호 #39",
+     "(patch) 26.6 패치 노트 — 아리 #0",
+     "(wiki) 한국의 구미호 #8"
+    ],
+    "distinct_docs": 4,
+    "adjacent_pairs": 0,
+    "redundancy": 0.273,
+    "relevance": 0.356
+   }
+  },
+  {
+   "item_id": "Yasuo",
+   "question": "야스오의 스토리를 알려줘",
+   "similarity": {
+    "evidence": [
+     "(universe) 야스오 배경 이야기 #0",
+     "(universe) 야스오 배경 이야기 #1",
+     "(universe) 야스오 배경 이야기 #4",
+     "(universe) 야스오 배경 이야기 #3",
+     "(universe) 야스오 배경 이야기 #2",
+     "(patch) 26.17 패치 노트 — 야스오 #0"
+    ],
+    "distinct_docs": 2,
+    "adjacent_pairs": 4,
+    "redundancy": 0.521,
+    "relevance": 0.365
+   },
+   "mmr": {
+    "evidence": [
+     "(universe) 야스오 배경 이야기 #0",
+     "(universe) 야스오 배경 이야기 #1",
+     "(universe) 야스오 배경 이야기 #4",
+     "(universe) 야스오 배경 이야기 #3",
+     "(patch) 26.17 패치 노트 — 야스오 #0",
+     "(universe) 아이오니아 (지역) #0"
+    ],
+    "distinct_docs": 3,
+    "adjacent_pairs": 2,
+    "redundancy": 0.446,
+    "relevance": 0.346
+   }
+  },
+  {
+   "item_id": "Garen",
+   "question": "가렌은 최근 패치에서 어떻게 바뀌었고 데마시아에서 어떤 위치야?",
+   "similarity": {
+    "evidence": [
+     "(universe) 가렌 배경 이야기 #0",
+     "(patch) 26.14 패치 노트 — 가렌 #0",
+     "(universe) 가렌 배경 이야기 #3",
+     "(universe) 가렌 배경 이야기 #1",
+     "(universe) 가렌 배경 이야기 #2",
+     "(patch) 26.5 패치 노트 — 가렌 #0"
+    ],
+    "distinct_docs": 3,
+    "adjacent_pairs": 3,
+    "redundancy": 0.463,
+    "relevance": 0.413
+   },
+   "mmr": {
+    "evidence": [
+     "(universe) 가렌 배경 이야기 #0",
+     "(patch) 26.14 패치 노트 — 가렌 #0",
+     "(universe) 가렌 배경 이야기 #3",
+     "(wiki) 리그 오브 레전드의 등장인물 #19",
+     "(wiki) 리그 오브 레전드의 등장인물 #50",
+     "(wiki) 리그 오브 레전드의 등장인물 #51"
+    ],
+    "distinct_docs": 3,
+    "adjacent_pairs": 1,
+    "redundancy": 0.308,
+    "relevance": 0.373
+   }
+  },
+  {
+   "item_id": "LeeSin",
+   "question": "리 신은 최근 패치들에서 어떻게 바뀌었어?",
+   "similarity": {
+    "evidence": [
+     "(patch) 26.5 패치 노트 — 리 신 #0",
+     "(patch) 26.21 패치 노트 — 리 신 #0",
+     "(patch) 26.12 패치 노트 — 리 신 #0",
+     "(patch) 26.4 패치 노트 — 리 신 #0",
+     "(patch) 26.10 패치 노트 — 리 신 #0",
+     "(universe) 리 신 배경 이야기 #2"
+    ],
+    "distinct_docs": 6,
+    "adjacent_pairs": 0,
+    "redundancy": 0.631,
+    "relevance": 0.479
+   },
+   "mmr": {
+    "evidence": [
+     "(patch) 26.5 패치 노트 — 리 신 #0",
+     "(patch) 26.21 패치 노트 — 리 신 #0",
+     "(patch) 26.12 패치 노트 — 리 신 #0",
+     "(patch) 26.4 패치 노트 — 리 신 #0",
+     "(universe) 리 신 배경 이야기 #1",
+     "(universe) 리 신 배경 이야기 #0"
+    ],
+    "distinct_docs": 5,
+    "adjacent_pairs": 1,
+    "redundancy": 0.494,
+    "relevance": 0.443
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+chroma/
+data/collect_cache.json
+# Riot 게임 자산에서 만든 파일 — 재배포하지 않는다 (3D 모델 · 선택 대사 · 아이콘). 각 scripts/build_*.py로 다시 만든다
+static/
+.tools-venv/
+.playwright-mcp/
+.DS_Store

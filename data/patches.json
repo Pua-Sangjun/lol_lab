@@ -1,0 +1,475 @@
+{
+ "built_at": "2026-10-22",
+ "patches": [
+  {
+   "version": "26.21",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-21-notes/",
+   "champions": {
+    "azir": "아지르",
+    "caitlyn": "케이틀린",
+    "darius": "다리우스",
+    "jinx": "징크스",
+    "leesin": "리 신",
+    "leesin--1": "로크",
+    "missfortune": "미스 포츈",
+    "nidalee": "니달리",
+    "nunuandwillump": "누누와 윌럼프",
+    "orianna": "오리아나",
+    "qiyana": "키아나",
+    "rammus": "람머스",
+    "ryze": "라이즈",
+    "sion": "사이온",
+    "taliyah": "탈리야",
+    "taric": "타릭",
+    "tristana": "트리스타나",
+    "twistedfate": "트위스티드 페이트",
+    "varus": "바루스",
+    "velkoz": "벨코즈",
+    "viktor": "빅토르",
+    "wukong": "오공",
+    "xinzhao": "신 짜오",
+    "yone": "요네",
+    "zyra": "자이라"
+   },
+   "items": {
+    "dawncore": "요새파괴자",
+    "dawncore--1": "새벽심장",
+    "dawncore--2": "탐욕의 군화",
+    "hubris": "오만"
+   }
+  },
+  {
+   "version": "26.20",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-20-notes/",
+   "champions": {
+    "ambessa": "암베사",
+    "ashe": "애쉬",
+    "cassiopeia": "카시오페아",
+    "diana": "다이애나",
+    "kennen": "케넨",
+    "kindred": "킨드레드",
+    "ksante": "크산테",
+    "lillia": "릴리아",
+    "lucian": "루시안",
+    "mordekaiser": "모데카이저",
+    "neeko": "니코",
+    "smolder": "스몰더",
+    "swain": "스웨인",
+    "tahmkench": "탐 켄치",
+    "vayne": "베인",
+    "vayne--1": "유나라"
+   },
+   "items": {
+    "experimental-hexplate": "실험적 마공학판",
+    "hextech-rocketbelt": "마법공학 로켓 벨트",
+    "runaans-hurricane": "루난의 허리케인"
+   }
+  },
+  {
+   "version": "26.19",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-19-notes/",
+   "champions": {
+    "aatrox": "아트록스",
+    "aphelios": "아펠리오스",
+    "aurora": "오로라",
+    "draven": "드레이븐",
+    "elise": "엘리스",
+    "fiora": "피오라",
+    "khazix": "카직스",
+    "lillia": "릴리아",
+    "lucian": "루시안",
+    "masteryi": "마스터 이",
+    "nasus": "나서스",
+    "nocturne": "녹턴",
+    "poppy": "뽀삐",
+    "rumble": "럼블",
+    "ryze": "라이즈",
+    "vi": "바이",
+    "volibear": "볼리베어"
+   },
+   "items": {}
+  },
+  {
+   "version": "26.18",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-18-notes/",
+   "champions": {
+    "bard": "바드",
+    "cassiopeia": "카시오페아",
+    "ekko": "에코",
+    "kassadin": "카사딘",
+    "masteryi": "마스터 이",
+    "nautilus": "노틸러스",
+    "seraphine": "세라핀",
+    "syndra": "신드라",
+    "viego": "비에고",
+    "zaahen": "자헨",
+    "zeri": "제리"
+   },
+   "items": {
+    "guinsoos-rageblade": "구인수의 격노검"
+   }
+  },
+  {
+   "version": "26.17",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-17-notes/",
+   "champions": {
+    "aurelionsol": "아우렐리온 솔",
+    "chogath": "초가스",
+    "graves": "그레이브즈",
+    "irelia": "이렐리아",
+    "leblanc": "르블랑",
+    "nasus": "나서스",
+    "nocturne": "녹턴",
+    "qiyana": "키아나",
+    "thresh": "쓰레쉬",
+    "trundle": "트런들",
+    "vayne": "베인",
+    "xerath": "제라스",
+    "yasuo": "야스오",
+    "yone": "요네"
+   },
+   "items": {
+    "stormrazor": "폭풍갈퀴",
+    "sundered-sky": "갈라진 하늘"
+   }
+  },
+  {
+   "version": "26.16",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-16-notes/",
+   "champions": {
+    "azir": "아지르",
+    "belveth": "벨베스",
+    "camille": "카밀",
+    "gwen": "그웬",
+    "kennen": "케넨",
+    "nasus": "나서스",
+    "poppy": "뽀삐"
+   },
+   "items": {
+    "berserkers-greaves": "광전사의 군화",
+    "black-cleaver": "칠흑의 양날 도끼",
+    "eclipse": "월식",
+    "runaans-hurricane": "루난의 허리케인",
+    "steraks-gage": "스테락의 도전",
+    "sundered-sky": "갈라진 하늘",
+    "sunfire-cape": "태양불꽃 망토",
+    "chainlaced-crushers": "사슬끈 분쇄자",
+    "spellslingers-shoes": "주문투척자의 신발",
+    "tiamat": "티아맷",
+    "fleet-footwork": "기민한 발놀림",
+    "hail-of-blades": "칼날비"
+   }
+  },
+  {
+   "version": "26.15",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-15-notes/",
+   "champions": {
+    "alistar": "알리스타",
+    "belveth": "벨베스",
+    "kaisa": "카이사",
+    "locke": "로크",
+    "maokai": "마오카이",
+    "mordekaiser": "모데카이저",
+    "naafiri": "나피리",
+    "riven": "리븐",
+    "sylas": "사일러스",
+    "volibear": "볼리베어",
+    "zac": "자크"
+   },
+   "items": {
+    "bastionbreaker": "요새파괴자",
+    "terminus": "경계",
+    "yun-tal-wildarrows": "윤 탈 야생화살",
+    "jack-of-all-trades": "다재다능"
+   }
+  },
+  {
+   "version": "26.14",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-14-notes/",
+   "champions": {
+    "azir": "아지르",
+    "corki": "코르키",
+    "garen": "가렌",
+    "jayce": "제이스",
+    "locke": "로크",
+    "mordekaiser": "모데카이저",
+    "nami": "나미",
+    "senna": "세나",
+    "seraphine": "세라핀",
+    "yunara": "유나라"
+   },
+   "items": {
+    "immortal-path": "불멸의 길",
+    "protoplasm-harness": "원형질 안전벨트",
+    "hextech-rocketbelt": "마법공학 로켓 벨트"
+   }
+  },
+  {
+   "version": "26.13",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-13-notes/",
+   "champions": {
+    "aphelios": "아펠리오스",
+    "bard": "바드",
+    "brand": "브랜드",
+    "cassiopeia": "카시오페아",
+    "draven": "드레이븐",
+    "kaisa": "카이사",
+    "ksante": "크산테",
+    "leblanc": "르블랑",
+    "olaf": "올라프",
+    "poppy": "뽀삐",
+    "qiyana": "키아나",
+    "reksai": "렉사이",
+    "rumble": "럼블",
+    "senna": "세나",
+    "sion": "사이온",
+    "vex": "벡스",
+    "zaahen": "자헨"
+   },
+   "items": {
+    "dorans-helm": "도란의 투구",
+    "imperial-mandate": "제국의 명령"
+   }
+  },
+  {
+   "version": "26.12",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-12-notes/",
+   "champions": {
+    "aatrox": "아트록스",
+    "gwen": "그웬",
+    "hwei": "흐웨이",
+    "jax": "잭스",
+    "leesin": "리 신",
+    "nocturne": "녹턴",
+    "orianna": "오리아나",
+    "ryze": "라이즈",
+    "sylas": "사일러스",
+    "syndra": "신드라",
+    "tristana": "트리스타나",
+    "varus": "바루스",
+    "xinzhao": "신 짜오",
+    "yuumi": "유미"
+   },
+   "items": {
+    "teleport": "순간이동"
+   }
+  },
+  {
+   "version": "26.11",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-11-notes/",
+   "champions": {
+    "brand": "브랜드",
+    "diana": "다이애나",
+    "ekko": "에코",
+    "heimerdinger": "하이머딩거",
+    "kassadin": "카사딘",
+    "quinn": "퀸",
+    "smolder": "스몰더",
+    "teemo": "티모",
+    "xinzhao": "신 짜오"
+   },
+   "items": {
+    "summon-aery": "콩콩이 소환",
+    "aftershock": "여진",
+    "guardian": "수호자",
+    "dream-maker": "꿈 생성기",
+    "moonstone-renewer": "월석 재생기",
+    "imperial-mandate": "제국의 명령",
+    "echoes-of-helia": "헬리아의 메아리",
+    "locket-of-the-iron-solari": "강철의 솔라리 펜던트",
+    "knights-vow": "기사의 맹세",
+    "zekes-convergence": "지크의 융합",
+    "experimental-hexplate": "실험적 마공학판",
+    "heartsteel": "강철심장",
+    "statikk-shiv": "스태틱의 단검",
+    "deathfire-touch": "죽음불꽃 손길"
+   }
+  },
+  {
+   "version": "26.10",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-10-notes/",
+   "champions": {
+    "ambessa": "암베사",
+    "anivia": "애니비아",
+    "ashe": "애쉬",
+    "galio": "갈리오",
+    "leesin": "리 신",
+    "naafiri": "나피리",
+    "quinn": "퀸",
+    "shyvana": "쉬바나",
+    "smolder": "스몰더",
+    "wukong": "오공",
+    "zed": "제드",
+    "zeri": "제리"
+   },
+   "items": {
+    "lich-bane": "도란의 활",
+    "lich-bane--1": "도란의 투구",
+    "lich-bane--2": "탐욕의 군화 / 불멸의 길",
+    "lich-bane--3": "리치베인",
+    "voltaic-cyclosword": "벼락폭풍검",
+    "deathfire-touch": "죽음불꽃 손길",
+    "stormraider-surge": "폭풍전사의 포효"
+   }
+  },
+  {
+   "version": "26.9",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-9-notes/",
+   "champions": {
+    "ambessa": "암베사",
+    "briar": "브라이어",
+    "ezreal": "이즈리얼",
+    "gragas": "그라가스",
+    "kennen": "케넨",
+    "shyvana": "쉬바나",
+    "tahmkench": "탐 켄치",
+    "taliyah": "탈리야",
+    "teemo": "티모",
+    "udyr": "우디르",
+    "warwick": "워윅",
+    "xinzhao": "신 짜오",
+    "zeri": "제리",
+    "zoe": "조이"
+   },
+   "items": {
+    "axiom-arc": "원칙의 원형낫",
+    "xxx": "[신규] 도란의 활",
+    "xxx--1": "[신규] 도란의 투구",
+    "xxx--2": "황혼과 새벽",
+    "xxx--3": "끝없는 갈망",
+    "xxx--4": "[신규] 탐욕의 군화",
+    "xxx--5": "오만",
+    "xxx--6": "[삭제] 기회",
+    "xxx--7": "흐르는 물의 지팡이",
+    "xxx--8": "[업데이트] 스태틱의 단검",
+    "xxx--9": "[삭제] 개척자",
+    "xxx--10": "[업데이트] 벼락폭풍검",
+    "death-touch": "[신규] 죽음불꽃 손길",
+    "phase-rush": "[삭제] 난입",
+    "stormraiders-surge": "[신규] 폭풍전사의 포효",
+    "arcane-comet": "신비로운 유성",
+    "hail-of-blades": "칼날비"
+   }
+  },
+  {
+   "version": "26.8",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-8-notes/",
+   "champions": {
+    "drmundo": "문도 박사",
+    "hwei": "흐웨이",
+    "karma": "카르마",
+    "lillia": "릴리아",
+    "lucian": "루시안",
+    "mel": "멜",
+    "tahmkench": "탐 켄치",
+    "yuumi": "유미",
+    "zilean": "질리언",
+    "zyra": "자이라"
+   },
+   "items": {}
+  },
+  {
+   "version": "26.7",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-7-notes/",
+   "champions": {
+    "cassiopeia": "카시오페아",
+    "graves": "그레이브즈",
+    "kalista": "칼리스타",
+    "karma": "카르마",
+    "nami": "나미",
+    "ornn": "오른",
+    "rell": "렐",
+    "shyvana": "쉬바나",
+    "singed": "신지드",
+    "veigar": "베이가"
+   },
+   "items": {
+    "swain": "스웨인의 핫 치킨 보상 프로그램"
+   }
+  },
+  {
+   "version": "26.6",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-6-notes/",
+   "champions": {
+    "ahri": "아리",
+    "azir": "아지르",
+    "cassiopeia": "카시오페아",
+    "lissandra": "리산드라",
+    "olaf": "올라프",
+    "pyke": "파이크",
+    "shen": "쉔",
+    "skarner": "스카너",
+    "tryndamere": "트린다미어",
+    "tryndamere--1": "자헨"
+   },
+   "items": {
+    "chempunk-chainsword": "화공 펑크 사슬검",
+    "sunfire-aegis": "태양불꽃 방패"
+   }
+  },
+  {
+   "version": "26.5",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-5-notes/",
+   "champions": {
+    "akali": "아칼리",
+    "azir": "아지르",
+    "garen": "가렌",
+    "leesin": "리 신",
+    "lillia": "릴리아",
+    "mel": "멜",
+    "neeko": "니코",
+    "nocturne": "녹턴",
+    "orianna": "오리아나",
+    "samira": "사미라",
+    "taliyah": "탈리야",
+    "varus": "바루스",
+    "volibear": "볼리베어"
+   },
+   "items": {
+    "kha-zix": "카직스:",
+    "hubris": "오만",
+    "locket-of-the-iron-solari": "강철의 솔라리 펜던트"
+   }
+  },
+  {
+   "version": "26.4",
+   "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-4-notes/",
+   "champions": {
+    "ambessa": "암베사",
+    "annie": "애니",
+    "aphelios": "아펠리오스",
+    "brand": "브랜드",
+    "braum": "브라움",
+    "camille": "카밀",
+    "darius": "다리우스",
+    "fizz": "피즈",
+    "graves": "그레이브즈",
+    "gwen": "그웬",
+    "hwei": "흐웨이",
+    "illaoi": "일라오이",
+    "jinx": "징크스",
+    "kassadin": "카사딘",
+    "kayle": "케일",
+    "kennen": "케넨",
+    "leesin": "리 신",
+    "lux": "럭스",
+    "maokai": "마오카이",
+    "naafiri": "나피리",
+    "qiyana": "키아나",
+    "rengar": "렝가",
+    "rumble": "럼블",
+    "ryze": "라이즈",
+    "samira": "사미라",
+    "senna": "세나",
+    "swain": "스웨인",
+    "syndra": "신드라",
+    "teemo": "티모",
+    "twitch": "트위치",
+    "udyr": "우디르",
+    "xayah": "자야",
+    "zac": "자크"
+   },
+   "items": {}
+  }
+ ]
+}

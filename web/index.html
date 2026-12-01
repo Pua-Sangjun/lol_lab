@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rift Lab</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚔️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- 제목용 명조체만 받는다(굵기 700 하나). 본문은 시스템 글꼴 — 내려받을 글꼴 데이터를 줄인다 -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail">
+      <h1 class="brand"><button id="home" type="button" title="첫 화면으로">Rift Lab</button></h1>
+      <p class="tagline">공식 패치 노트와 세계관 문서를 근거로 답하는 챔피언 지식 서비스</p>
+
+      <label class="field">
+        <span>챔피언</span>
+        <input id="champ-filter" type="search" placeholder="이름 · 역할 · 지역으로 찾기" autocomplete="off">
+      </label>
+      <ul id="champ-grid" class="champ-grid" aria-label="챔피언 목록"></ul>
+
+      <dl class="counts">
+        <div><dt>챔피언 색인</dt><dd id="meta-count">–</dd></div>
+        <div><dt>문서 청크</dt><dd id="doc-count">–</dd></div>
+      </dl>
+      <div id="notice" class="notice" hidden></div>
+    </aside>
+
+    <main class="stage">
+      <div id="disclaimer" class="disclaimer" hidden></div>
+
+      <header id="champ-head" class="champ-head" hidden>
+        <div class="champ-text">
+          <p id="champ-title" class="champ-title"></p>
+          <h2 id="champ-name"></h2>
+          <p id="champ-meta" class="sub"></p>
+        </div>
+        <div id="champ-holo" class="champ-holo" hidden><canvas aria-label="챔피언 3D 모델 (끌어서 돌리기)"></canvas>
+          <div id="holo-status" class="holo-status" role="status" aria-live="polite"></div></div>
+        <div id="champ-voice" class="voice"></div>
+      </header>
+
+      <nav class="modes" aria-label="기능">
+        <button class="mode is-active" data-mode="qa">질의응답</button>
+        <button class="mode" data-mode="play">플레이 가이드</button>
+        <button class="mode" data-mode="counter">상대 가이드</button>
+        <button class="mode" data-mode="patch">패치 변화 리포트</button>
+        <button class="mode" data-mode="story">스토리 가이드</button>
+        <button class="mode" data-mode="explore">조건으로 찾기</button>
+      </nav>
+      <p id="mode-sub" class="sub mode-sub"></p>
+
+      <section id="feed" class="feed" aria-live="polite"></section>
+
+      <div id="progress" class="progress" hidden>
+        <ol>
+          <li data-step="collect">관련 문서 찾기</li>
+          <li data-step="answer">답변 작성</li>
+        </ol>
+        <p id="progress-detail"></p>
+      </div>
+
+      <form id="composer" class="composer">
+        <textarea id="prompt" rows="2"></textarea>
+        <button id="send" type="submit" class="primary">질문하기</button>
+      </form>
+      <button id="clear" class="quiet" type="button">이 챔피언 대화 지우기</button>
+
+      <footer id="legal" class="legal"></footer>
+    </main>
+  </div>
+
+  <script src="champion_search.js"></script>
+  <script src="champion_voice.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
